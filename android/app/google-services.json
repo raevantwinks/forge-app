@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "97560166334",
+    "project_id": "gym-ray",
+    "storage_bucket": "gym-ray.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97560166334:android:3cf11624ea02b1e8ce43ef",
+        "android_client_info": {
+          "package_name": "com.example.gym_ray"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDolm2_0WkFQZcz5MTHfCHnAtn0XjYMstk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

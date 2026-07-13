@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "gym-ray",
+          "appId": "1:97560166334:android:3cf11624ea02b1e8ce43ef",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "gym-ray",
+          "configurations": {
+            "android": "1:97560166334:android:3cf11624ea02b1e8ce43ef",
+            "ios": "1:97560166334:ios:6ede5f3775040887ce43ef",
+            "macos": "1:97560166334:ios:6ede5f3775040887ce43ef",
+            "web": "1:97560166334:web:2ed071d05c7aed2bce43ef",
+            "windows": "1:97560166334:web:49abf76d03ba3aedce43ef"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "site": "forgee",  
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+name: gym_ray
+description: "A new Flutter project for Gym Tracking."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: any
+  cloud_firestore: any
+  google_fonts: any
+  firebase_auth: any
+  intl: any
+  provider: any
+  shared_preferences: any
+  flutter_local_notifications: any
+  timezone: any
+  video_player: ^2.10.1 
+  chewie: any 
+  http: ^1.6.0
+  google_generative_ai: ^0.4.7
+  image_picker: ^1.2.1
+  firebase_storage: ^13.2.0
+  image_cropper: ^12.1.0
+  photo_manager: ^3.9.0
+  screenshot: ^3.0.0
+  path_provider: ^2.1.5
+  share_plus: ^12.0.1
+  visibility_detector: ^0.4.0+2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.3.1
+  flutter_launcher_icons: ^0.13.1
+
+# 🔥 KONFIGURASI LOGO APLIKASI 🔥
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png" # 👈 Pastikan logomu namanya ini
+  min_sdk_android: 21 
+
+# 🔥🔥🔥 KONFIGURASI SPLASH SCREEN (BACKGROUND PUTIH) 🔥🔥🔥
+flutter_native_splash:
+  color: "#FFFFFF" # 👈 Warna background jadi PUTIH BERSIH
+  image: "assets/images/app_icon.png" # 👈 Logo di tengah
+  # Wajib buat Android 12+ biar mulus
+  android_12:
+    image: "assets/images/app_icon.png"
+    icon_background_color: "#FFFFFF" # 👈 Android 12+ juga PUTIH
+  ios: true
+
+flutter:
+  uses-material-design: true
+
+  # DAFTAR GAMBAR DAN VIDEO
+  assets:
+    - assets/images/
+    - assets/videos/
